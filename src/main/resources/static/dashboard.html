@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard | GeoSecure Bank</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <div class="dashboard-shell">
+    <aside class="sidebar">
+      <h2>GeoSecure</h2>
+      <a href="/dashboard.html">Dashboard</a>
+      <a href="/account.html">Account</a>
+      <a href="/transfer.html">Transfer</a>
+      <a href="/transactions.html">Transactions</a>
+      <a href="/loan.html">Loans</a>
+      <a href="/profile.html">Profile</a>
+    </aside>
+    <main class="dashboard-content">
+      <div class="topbar">
+        <div>
+          <h1 id="welcomeText">Welcome</h1>
+          <p>Secure access to your account, transfers, and statements.</p>
+        </div>
+        <a href="/profile.html" class="btn secondary">Profile</a>
+      </div>
+      <div class="card-grid">
+        <div class="card accent"><h3>Available Balance</h3><p id="balance" class="metric">Rs.0</p></div>
+        <div class="card"><h3>Account Number</h3><p id="accountNumber">-</p></div>
+        <div class="card"><h3>Customer Name</h3><p id="customerName">-</p></div>
+        <div class="card"><h3>Contact</h3><p id="contactInfo">-</p></div>
+      </div>
+      <div class="card">
+        <h3>Quick Actions</h3>
+        <div class="actions">
+          <a class="btn primary" href="/account.html">Account</a>
+          <a class="btn secondary" href="/transfer.html">Transfer</a>
+          <a class="btn secondary" href="/transactions.html">Transactions</a>
+          <a class="btn secondary" href="/loan.html">Loans</a>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Recent Transactions</h3>
+        <ul id="transactionsList" class="list"></ul>
+      </div>
+    </main>
+  </div>
+  <script src="/js/app.js"></script>
+</body>
+</html>

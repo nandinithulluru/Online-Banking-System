@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Account | GeoSecure Bank</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <div class="dashboard-shell">
+    <aside class="sidebar">
+      <h2>GeoSecure</h2>
+      <a href="/dashboard.html">Dashboard</a>
+      <a href="/account.html">Account</a>
+      <a href="/transfer.html">Transfer</a>
+      <a href="/transactions.html">Transactions</a>
+      <a href="/loan.html">Loans</a>
+      <a href="/profile.html">Profile</a>
+    </aside>
+    <main class="dashboard-content">
+      <div class="topbar">
+        <div>
+          <h1>My Account</h1>
+          <p id="accountSubtitle">Manage balances, transfers, and activity.</p>
+        </div>
+        <a href="/profile.html" class="btn secondary">Edit Profile</a>
+      </div>
+
+      <div class="card-grid">
+        <div class="card accent">
+          <h3>Balance</h3>
+          <p id="accountBalance" class="metric">Rs.0</p>
+        </div>
+        <div class="card">
+          <h3>Account Number</h3>
+          <p id="accountNumberDisplay">-</p>
+        </div>
+        <div class="card">
+          <h3>Customer Name</h3>
+          <p id="accountName">-</p>
+        </div>
+        <div class="card">
+          <h3>Contact</h3>
+          <p id="accountContact">-</p>
+        </div>
+      </div>
+
+      <div class="card-grid">
+        <div class="card">
+          <h3>Deposit</h3>
+          <form id="depositForm">
+            <input type="number" id="depositAmount" placeholder="Amount" required />
+            <input type="text" id="depositDescription" placeholder="Description" required />
+            <button type="submit">Deposit</button>
+          </form>
+        </div>
+        <div class="card">
+          <h3>Withdraw</h3>
+          <form id="withdrawForm">
+            <input type="number" id="withdrawAmount" placeholder="Amount" required />
+            <input type="text" id="withdrawDescription" placeholder="Description" required />
+            <button type="submit">Withdraw</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Transfer Funds</h3>
+        <form id="transferForm">
+          <input type="text" id="senderAccountNumber" placeholder="Your Account Number" required />
+          <input type="text" id="receiverAccountNumber" placeholder="Receiver Account Number" required />
+          <input type="number" id="amount" placeholder="Amount" required />
+          <input type="text" id="description" placeholder="Description" required />
+          <button type="submit">Transfer</button>
+        </form>
+      </div>
+
+      <div class="card">
+        <h3>Recent Activity</h3>
+        <ul id="accountTransactions" class="list"></ul>
+      </div>
+    </main>
+  </div>
+  <script src="/js/app.js"></script>
+</body>
+</html>
